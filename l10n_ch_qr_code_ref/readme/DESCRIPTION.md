@@ -1,0 +1,1 @@
+Always use the invoice name as free communication content.
