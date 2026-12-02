@@ -1,0 +1,1 @@
+Select bank by matching currency of invoice.
