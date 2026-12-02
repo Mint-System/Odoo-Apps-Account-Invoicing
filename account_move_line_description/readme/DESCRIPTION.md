@@ -1,0 +1,1 @@
+Create invoice line description without product default code.
